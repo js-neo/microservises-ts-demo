@@ -1,0 +1,28 @@
+{
+  "name": "@company/shared-types",
+  "version": "1.0.0",
+  "description": "Contract-only TypeScript types for company microservices (orders, drivers, notifications).",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "test": "echo \"No runtime tests \u2014 this package only contains types\" && exit 0"
+  },
+  "publishConfig": {
+    "access": "restricted"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+.idea
+scripts
+project_contents.txt
+script_debug.log
+
+node_modules
+packages/driver-service/node_modules
+packages/notification-service/node_modules
+order-service/node_modules
+
+# TypeScript build outputs
+**/dist
+**/*.tsbuildinfo

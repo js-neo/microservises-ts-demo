@@ -1,0 +1,19 @@
+{
+  "name": "microservises-ts-demo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=packages/order-service\" \"npm run dev --workspace=packages/driver-service\" \"npm run dev --workspace=packages/notification-service\"",
+    "chmod:tree": "chmod +x scripts/collect-contents.sh",
+    "tree": "chmod +x scripts/collect-contents.sh && sh scripts/project-tree.sh",
+    "chmod:content": "chmod +x scripts/collect-contents.sh",
+    "content": "chmod +x scripts/collect-contents.sh && sh scripts/collect-contents.sh"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
